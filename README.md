@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Rida</h1>
 <h3 align="center">A passionate frontend developer from England, UK</h3>
 
-- 🔭 I’m currently working on [Book Discvovery](https://github.com/RidaAli110/Book-Discovery.git)
+- 🔭 I’m currently working on [ISS Tracker](https://github.com/RidaAli110/ISS-Tracker.git)
 
 - 🌱 I’m currently learning **React - TypeScript**
 
